@@ -1,0 +1,15 @@
+# Python leftovers
+__pycache__/
+.venv/
+# Editor settings
+.idea/
+.vscode/
+# Build output
+build/
+dist/
+out/
+target/
+*.spec
+# Secrets and logs
+.env
+*.log
