@@ -14,6 +14,10 @@ Shows whether your tests would notice a threshold rule being wrong by one.
 
 The app needs no keys, accounts or network access.
 
+## References
+
+Pinto, G. (2026). Do AI-Generated tests verify anything? arXiv. Available at: [Do AI-Generated tests verify anything? Paper](https://arxiv.org/abs/2612.22284v1) .
+
 ## License
 
 MIT, see the [LICENSE](https://github.com/polarvapourer/Boundary-Check/blob/main/LICENSE).
